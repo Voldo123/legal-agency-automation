@@ -1,0 +1,7 @@
+BEGIN;
+
+ALTER TABLE users
+  ADD COLUMN IF NOT EXISTS deactivation_reason TEXT,
+  ADD COLUMN IF NOT EXISTS deactivated_at TIMESTAMP;
+
+COMMIT;

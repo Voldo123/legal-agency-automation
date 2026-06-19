@@ -1,0 +1,38 @@
+.env
+.env.local
+.env.production
+!.env.example
+*.log
+
+# binaries
+bin/
+dist/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# runtime
+storage/
+.run/
+
+# thesis / diagrams / internal notes (не публикуем на GitHub)
+docs/
+SPEC.md
+ЗАМЕТКИ.md
+scripts/generate-*.py
+
+# SSH keys (never commit)
+zwil
+zwil.pub
+id_ed25519
+id_ed25519.pub

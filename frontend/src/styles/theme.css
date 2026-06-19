@@ -1,0 +1,172 @@
+/* ---------------------------------------------------------------------------
+   Светлая тема — нейтральный сланцевый фон, спокойный синий акцент, без «грязного» серо-синего.
+   Тёмная тема — глубокий zinc (не холодный сине-чёрный), мягкие границы и читаемый текст.
+   Переменные Element Plus в html.dark переопределяют дефолтный dark после импорта css-vars.
+--------------------------------------------------------------------------- */
+
+:root {
+  --app-font-sans:
+    'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei',
+    sans-serif;
+
+  /* Фон */
+  --app-bg: #f4f6f9;
+  --app-bg-subtle:
+    radial-gradient(900px 480px at 85% -5%, rgba(37, 99, 235, 0.045), transparent 52%),
+    radial-gradient(700px 400px at 0% 100%, rgba(15, 23, 42, 0.03), transparent 48%), #f4f6f9;
+
+  /* Текст */
+  --app-text-strong: #0f172a;
+  --app-text-muted: #64748b;
+  --app-text-subtle: #94a3b8;
+  --app-warning-text: #b45309;
+
+  --app-accent: #1e4a8c;
+  --app-accent-soft: #2563eb;
+
+  --app-border: rgba(15, 23, 42, 0.08);
+  --app-header-border: rgba(15, 23, 42, 0.07);
+  --app-card-bg: #ffffff;
+  --app-card-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 16px rgba(15, 23, 42, 0.045);
+  --app-card-hover-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+
+  --aside-bg-top: #0f172a;
+  --aside-bg-bottom: #020617;
+  --aside-border: rgba(148, 163, 184, 0.12);
+  --aside-text: #cbd5e1;
+  --aside-muted: #64748b;
+  --aside-menu-hover-bg: rgba(255, 255, 255, 0.07);
+  --aside-menu-active-bg: linear-gradient(90deg, rgba(37, 99, 235, 0.22), rgba(37, 99, 235, 0.06));
+  --aside-menu-active-bar: #60a5fa;
+
+  --login-panel-glow: linear-gradient(135deg, rgba(37, 99, 235, 0.22), rgba(15, 23, 42, 0.08));
+
+  --layout-header-bg: rgba(255, 255, 255, 0.88);
+  --layout-header-blur: 12px;
+  --layout-header-shadow-inset: inset 0 -1px 0 rgba(15, 23, 42, 0.06);
+  --layout-brand-color: #0f172a;
+  --layout-user-name-color: #64748b;
+}
+
+html {
+  --el-color-primary: #1e4a8c;
+  --el-color-primary-light-3: #355f9e;
+  --el-color-primary-light-5: #556fae;
+  --el-color-primary-light-7: #8fa8cb;
+  --el-color-primary-light-9: #e8eef6;
+  --el-color-primary-dark-2: #163865;
+}
+
+html.dark {
+  color-scheme: dark;
+
+  /* Наши переменные приложения */
+  --app-bg: #121316;
+  --app-bg-subtle:
+    radial-gradient(880px 520px at 75% -15%, rgba(59, 130, 246, 0.07), transparent 55%),
+    radial-gradient(600px 380px at 0% 90%, rgba(244, 244, 245, 0.02), transparent 45%), #121316;
+
+  /* Контрастные заголовки и подписи — без «сливания» с фоном карточек */
+  --app-text-strong: #fafafa;
+  --app-text-muted: #d4d4d8;
+  --app-text-subtle: #a3a3a8;
+  --app-warning-text: #fbbf24;
+
+  --app-accent: #60a5fa;
+  --app-accent-soft: #93c5fd;
+
+  --app-border: rgba(244, 244, 245, 0.09);
+  --app-header-border: rgba(244, 244, 245, 0.08);
+  --app-card-bg: #1b1c1f;
+  --app-card-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 28px rgba(0, 0, 0, 0.35);
+  --app-card-hover-shadow:
+    0 10px 32px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.07);
+
+  --aside-bg-top: #18181b;
+  --aside-bg-bottom: #0d0d0f;
+  --aside-border: rgba(255, 255, 255, 0.06);
+  --aside-text: #e4e4e7;
+  --aside-muted: #71717a;
+  --aside-menu-hover-bg: rgba(255, 255, 255, 0.06);
+  --aside-menu-active-bg: linear-gradient(90deg, rgba(96, 165, 250, 0.14), rgba(96, 165, 250, 0.03));
+  --aside-menu-active-bar: #60a5fa;
+
+  --login-panel-glow: linear-gradient(135deg, rgba(96, 165, 250, 0.18), rgba(24, 24, 27, 0.5));
+
+  --layout-header-bg: rgba(27, 28, 31, 0.92);
+  --layout-header-blur: 14px;
+  --layout-header-shadow-inset: inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+  --layout-brand-color: #fafafa;
+  --layout-user-name-color: #d4d4d8;
+
+  /* Element Plus dark — мягче дефолтных «жёстких» серых и primary */
+  --el-color-primary: #60a5fa;
+  --el-color-primary-light-3: #5089cf;
+  --el-color-primary-light-5: #4270a3;
+  --el-color-primary-light-7: #34577d;
+  --el-color-primary-light-8: #2d4b6c;
+  --el-color-primary-light-9: #263853;
+  --el-color-primary-dark-2: #7cb8fb;
+
+  --el-bg-color-page: #121316;
+  --el-bg-color: #1b1c1f;
+  --el-bg-color-overlay: #232428;
+
+  --el-text-color-primary: #fafafa;
+  --el-text-color-regular: #e4e4e7;
+  --el-text-color-secondary: #d4d4d8;
+  --el-text-color-placeholder: #a1a1aa;
+  --el-text-color-disabled: #71717a;
+
+  --el-border-color-darker: #52525b;
+  --el-border-color-dark: #49494e;
+  --el-border-color: #3f3f46;
+  --el-border-color-light: #353539;
+  --el-border-color-lighter: #2e2e32;
+  --el-border-color-extra-light: #27272a;
+
+  --el-fill-color-darker: #3f3f46;
+  --el-fill-color-dark: #353539;
+  --el-fill-color: #2e2e32;
+  --el-fill-color-light: #27272a;
+  --el-fill-color-lighter: #222226;
+  --el-fill-color-extra-light: #1e1e21;
+  --el-fill-color-blank: #1b1c1f;
+
+  --el-box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  --el-box-shadow-light: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --el-box-shadow-lighter: 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+body {
+  font-family: var(--app-font-sans);
+  color: var(--app-text-strong);
+  -webkit-font-smoothing: antialiased;
+}
+
+html.dark body {
+  color: var(--app-text-strong);
+}
+
+/* Карточки страниц */
+.app-page-card.el-card {
+  background-color: var(--app-card-bg);
+  border: 1px solid var(--app-border);
+  border-radius: 12px;
+  box-shadow: var(--app-card-shadow);
+}
+
+.app-page-card .el-card__header {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--app-text-strong);
+  border-bottom-color: var(--app-header-border);
+}
+
+html.dark .app-page-card.el-card {
+  --el-card-bg-color: var(--app-card-bg);
+}
+
+html.dark .app-page-card .el-card__header {
+  color: var(--app-text-strong);
+}
